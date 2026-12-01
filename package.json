@@ -1,0 +1,19 @@
+{
+  "name": "auth-app",
+  "version": "1.0.0",
+  "description": "Secure login for a job app (Railway + Postgres)",
+  "type": "commonjs",
+  "main": "server.js",
+  "engines": { "node": ">=18" },
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "connect-pg-simple": "^9.0.1",
+    "express": "^4.21.0",
+    "express-rate-limit": "^7.4.0",
+    "express-session": "^1.18.0",
+    "helmet": "^8.0.0",
+    "nodemailer": "^6.9.14",
+    "pg": "^8.12.0"
+  }
+}
